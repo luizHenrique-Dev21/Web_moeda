@@ -1,0 +1,55 @@
+header{
+    background-color: darkmagenta;
+    width: 100%;
+    text-align: center;
+    border-radius: 5px;
+    color: #fff;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+.container{
+    border: 1px;
+    border-color: black;
+    background-color: rgb(228, 189, 255);
+    width: 50%;
+    border-radius: 5px;
+    margin: auto;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+  
+}
+p{
+    display: inline;
+    font-size: 22px;
+    margin-left: 12%;
+}
+.para{
+    margin-top: 30px;
+}
+select{
+    font-size: 18px;
+    width: 30%;
+    border-radius: 5px;
+}
+.quantia{
+    font-size: 22px;
+    width: 30%;
+    border-radius: 5px;
+    display: inline;
+    margin-left: 35%;
+}
+.resultados{
+    font-size: 22px;
+    width: 30%;
+    border-radius: 5px;
+    display: inline;
+    margin-left: 35%;
+}
+input{
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+
